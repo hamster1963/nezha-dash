@@ -47,7 +47,7 @@
     "lucide-react": "^1.17.0",
     "luxon": "^3.7.2",
     "maxmind": "^5.0.6",
-    "next": "^16.4.5",
+    "next": "^16.5.1",
     "next-auth": "5.0.0-beta.32",
     "next-intl": "^4.13.0",
     "next-runtime-env": "^3.3.0",
